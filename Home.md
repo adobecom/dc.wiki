@@ -1,4 +1,4 @@
 Welcome to the DC Milo wiki!
 
 ***
-* [IMS Scope Update Guide](https://wiki.corp.adobe.com/display/ASM/IMS+Scope+Update+Guide)
+* [IMS Scope Update Guide](https://github.com/adobecom/dc/wiki/IMS-Scope-Update-Guide)
